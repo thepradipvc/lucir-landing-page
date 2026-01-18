@@ -1,0 +1,26 @@
+.refund_wrapper {
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: #333;
+  }
+  h1 {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  h1::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #333;
+    margin: 10px 0;
+  }
+  p {
+    margin: 10px 0;
+  }
+  .policy-section {
+    margin-bottom: 20px;
+  }
+}
